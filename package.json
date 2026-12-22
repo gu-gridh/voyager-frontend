@@ -1,7 +1,11 @@
+
 {
   "name": "voyager-frontend",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "serve": "vue-cli-service serve",
     "build": "vue-cli-service build",
@@ -9,26 +13,27 @@
   },
   "dependencies": {
     "axios": "^0.24.0",
-    "core-js": "^3.6.5",
+    "core-js": "^3.40.0",
     "ol": "^6.9.0",
     "ol-contextmenu": "^4.1.0",
     "ol-ext": "^4.0.17",
-    "vue": "^2.6.11",
-    "vue-router": "^3.5.3",
+    "vue": "2.7.16",
+    "vue-router": "^3.6.5",
     "vuetify": "^2.6.0",
     "vuex": "^3.6.2"
   },
   "devDependencies": {
-    "@vue/cli-plugin-babel": "~4.5.0",
-    "@vue/cli-plugin-eslint": "~4.5.0",
-    "@vue/cli-service": "~4.5.0",
-    "babel-eslint": "^10.1.0",
+    "@vue/cli-plugin-babel": "~5.0.8",
+    "@vue/cli-plugin-eslint": "~5.0.8",
+    "@vue/cli-service": "~5.0.8",
+    "@babel/core": "^7.26.0",
+    "@babel/eslint-parser": "^7.26.0",
     "deepmerge": "^4.2.2",
-    "eslint": "^6.7.2",
-    "eslint-plugin-vue": "^6.2.2",
-    "sass": "~1.32",
-    "sass-loader": "^12.3.0",
-    "vue-template-compiler": "^2.6.11"
+    "eslint": "^8.57.1",
+    "eslint-plugin-vue": "^9.32.0",
+    "sass": "^1.83.4",
+    "sass-loader": "^13.3.3",
+    "vue-template-compiler": "2.7.16"
   },
   "eslintConfig": {
     "root": true,
@@ -40,9 +45,13 @@
       "eslint:recommended"
     ],
     "parserOptions": {
-      "parser": "babel-eslint"
+      "parser": "@babel/eslint-parser",
+      "requireConfigFile": false
     },
-    "rules": {}
+    "rules": {
+      "vue/multi-word-component-names": "off",
+      "vue/no-reserved-component-names": "off"
+    }
   },
   "browserslist": [
     "> 1%",
